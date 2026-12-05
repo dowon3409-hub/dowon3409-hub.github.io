@@ -257,7 +257,7 @@ h2.sec {
 .caption .en { font-family: var(--f-en); font-weight: 700; letter-spacing: .2em; color: var(--white); }
 .caption .sep { width: 1px; height: 12px; background: rgba(201,208,255,.4); }
 @media (max-width: 560px) { .caption .sep { display: none; } }
-.top { position: fixed; z-index: 40; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 18px);
+.top { position: fixed; z-index: 40; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 96px);
   width: 52px; height: 52px; border-radius: 50%; border: 0; cursor: pointer; background: var(--blue); color: var(--white);
   font-family: var(--f-en); font-weight: 700; font-size: 22px; line-height: 1; display: grid; place-items: center;
   box-shadow: 0 10px 28px -8px rgba(30,37,128,.7); opacity: 0; transform: translateY(14px); pointer-events: none; transition: opacity .2s, transform .2s; }
@@ -916,6 +916,14 @@ h2.sec {
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
   }
 })();
+</script>
+
+<script>
+  (function(){var w=window;if(w.ChannelIO){return w.console.error("ChannelIO script included twice.");}var ch=function(){ch.c(arguments);};ch.q=[];ch.c=function(args){ch.q.push(args);};w.ChannelIO=ch;function l(){if(w.ChannelIOInitialized){return;}w.ChannelIOInitialized=true;var s=document.createElement("script");s.type="text/javascript";s.async=true;s.src="https://cdn.channel.io/plugin/ch-plugin-web.js";var x=document.getElementsByTagName("script")[0];if(x.parentNode){x.parentNode.insertBefore(s,x);}}if(document.readyState==="complete"){l();}else{w.addEventListener("DOMContentLoaded",l);w.addEventListener("load",l);}})();
+
+  ChannelIO('boot', {
+    "pluginKey": "cb033cc8-d967-42ea-8976-ea29b78c194e"
+  });
 </script>
 
 </body></html>
