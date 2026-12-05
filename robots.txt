@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://dowon3409-hub.github.io/sitemap.xml
